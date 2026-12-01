@@ -11,3 +11,4 @@ for (let dia = 1; dia <= dias; dia++) {
     totalProduzido = totalProduzido + producaoDia
 }
 
+module.exports = totalProduzido
